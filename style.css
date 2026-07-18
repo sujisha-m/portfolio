@@ -1,0 +1,40 @@
+body{
+background-color: rgb(215, 242, 250);
+display: flex;
+justify-content: center;
+}
+
+p{
+    color: brown;
+    font-size: 24pxs;
+
+}
+img {
+width: 150px;
+height: 150px;
+object-fit: cover;
+border-radius: 50%;
+
+
+}
+
+.profile section{
+    background-color: rgba(0, 0, 255, 0.541);
+    text-align: center;
+    border-radius: 8px;
+    padding: 40px;
+    width: 8px;
+}
+
+button{
+    border: none;
+    background-color: rgba(0, 195, 255, 0.966);
+    height: 30px;
+    width: 100px;
+    color: aliceblue;
+    border-radius: 8px;
+}
+a{
+   text-decoration: none;
+
+}
